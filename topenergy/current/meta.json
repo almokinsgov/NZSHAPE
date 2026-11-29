@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-11-22T11:30:54.172Z",
+  "fetchedAt": "2026-11-29T11:30:54.087Z",
   "timezone": "Pacific/Auckland",
   "trigger": {
     "type": "outages",
-    "previousSha256": "9012fd8d0456fd98e7fc5985df41c7a93dfaaff5981ce391a5aa3d79f2692b15",
-    "newSha256": "6794d61c2a67b8193a39dbf2501b9bd9b338ab92a23abfd374ce36556ce08fde"
+    "previousSha256": "6794d61c2a67b8193a39dbf2501b9bd9b338ab92a23abfd374ce36556ce08fde",
+    "newSha256": "22b289057baf640cdcca37dd16dd875558ff6baf78993c32b7fa75e88978a2f8"
   },
   "sources": {
     "outages": "https://outages.topenergy.co.nz/api/outages",
@@ -14,7 +14,7 @@
     "kmzAll": "https://outages.topenergy.co.nz/storage/kmz/polygonsAll.kmz",
     "mapUrl": "https://outages.topenergy.co.nz/"
   },
-  "archiveBase": "topenergy/archive/2026-11-23/20261123_003054",
+  "archiveBase": "topenergy/archive/2026-11-30/20261130_003054",
   "screenshot": {
     "attempted": false,
     "captured": false,
@@ -23,46 +23,46 @@
   "outageInfo": {
     "enabled": true,
     "currentDir": "topenergy/current/outages",
-    "archiveDir": "topenergy/archive/2026-11-23/20261123_003054/outages",
+    "archiveDir": "topenergy/archive/2026-11-30/20261130_003054/outages",
     "endpointTemplate": "https://outages.topenergy.co.nz/api/outage/{id}/info",
-    "totalIds": 17,
+    "totalIds": 14,
     "failedIds": []
   },
   "files": [
     {
       "key": "outages",
       "currentPath": "topenergy/current/outages.json",
-      "sha256": "6794d61c2a67b8193a39dbf2501b9bd9b338ab92a23abfd374ce36556ce08fde",
+      "sha256": "22b289057baf640cdcca37dd16dd875558ff6baf78993c32b7fa75e88978a2f8",
       "sourceUrl": "https://outages.topenergy.co.nz/api/outages",
-      "byteLength": 1744
+      "byteLength": 1459
     },
     {
       "key": "regions",
       "currentPath": "topenergy/current/regions.json",
-      "sha256": "a72c0a8e54eee4cad94ee46027d997dd85ecd237536adb6ad2e4027257c31b26",
+      "sha256": "c39c36ddabfe10a5f679517a52d055195e57221cbe9d5fa39a548e0c82353256",
       "sourceUrl": "https://outages.topenergy.co.nz/api/outages/regions",
-      "byteLength": 7586
+      "byteLength": 6241
     },
     {
       "key": "polygonsPlannedAll",
       "currentPath": "topenergy/current/polygonsPlannedAll.kmz",
-      "sha256": "7497d8ebe1325023e34db6f489c5ee7f364bc5d0fc5194ca3ff2f6443a8d63b6",
+      "sha256": "f4a4b56432f105aa600ce797536ab78b545603a0ef5170ecfc74c42afe4426ed",
       "sourceUrl": "https://outages.topenergy.co.nz/storage/kmz/polygonsPlannedAll.kmz",
-      "byteLength": 18758
+      "byteLength": 15950
     },
     {
       "key": "polygonsActiveAll",
       "currentPath": "topenergy/current/polygonsActiveAll.kmz",
-      "sha256": "93e06352750579e3128e806abf33451cc29b93f55ebe41bfc2dd6a2a01dfedd5",
+      "sha256": "fc350e0db44ec95ff1aa1cf15da4c06bafc978d22dfc30073529575cb476146d",
       "sourceUrl": "https://outages.topenergy.co.nz/storage/kmz/polygonsActiveAll.kmz",
       "byteLength": 351
     },
     {
       "key": "polygonsAll",
       "currentPath": "topenergy/current/polygonsAll.kmz",
-      "sha256": "98c17e30aee293b1d1a05f4e2a06ccb532cde9a48c2397d44c0da191e2caeaf4",
+      "sha256": "41111e7d7c7c4d7c81084ac21d0f9f0b417a1c13f692ad9502b843b1e3c72352",
       "sourceUrl": "https://outages.topenergy.co.nz/storage/kmz/polygonsAll.kmz",
-      "byteLength": 18786
+      "byteLength": 15911
     }
   ]
 }
